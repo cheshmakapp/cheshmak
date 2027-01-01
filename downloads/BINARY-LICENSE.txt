@@ -1,0 +1,20 @@
+Cheshmak 0.2.14 — binary distribution permission
+Copyright (c) 2026 Cheshmak contributors. All rights reserved except as below.
+
+Permission is granted, free of charge, to install and use the unmodified
+Cheshmak application binary and to redistribute that binary without charge,
+provided this notice and the bundled third-party notices are preserved.
+This permission does not grant a license to the application's source code,
+third-party catalogue artwork, film or series content, or third-party marks.
+Those rights remain with their respective holders. Use only content you
+are authorized to access. No affiliation with content owners is implied.
+
+THE APPLICATION IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+OR IMPLIED, INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE
+AND NONINFRINGEMENT. TO THE EXTENT PERMITTED BY LAW, THE AUTHORS ARE NOT
+LIABLE FOR CLAIMS, DAMAGES OR OTHER LIABILITY ARISING FROM ITS USE.
+
+Bundled Vazirmatn fonts: see FONT-LICENSE.txt (SIL OFL 1.1).
+Bundled Rust components: see THIRD-PARTY.txt. Their own licenses apply and
+are not restricted by this binary-only permission. System GTK, WebKitGTK,
+GStreamer and libcurl libraries are not included in this package.
